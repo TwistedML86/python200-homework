@@ -1,3 +1,5 @@
+# Video link: https://youtu.be/wKar49iDArQ
+
 import os
 
 from pathlib import Path

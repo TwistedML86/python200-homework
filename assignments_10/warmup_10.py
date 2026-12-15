@@ -25,6 +25,15 @@
 # 5. Revenue total: I would use deterministic code because adding
 # numbers is an exact calculation.
 
+# Q3
+# Incremental processing means processing only the new records
+# instead of processing all the records again.
+# If I processed all 365 records every time, I would make
+# unnecessary API calls, increasing the cost and processing time.
+# It could also overwrite previous recommendations with different
+# results. By skipping dates that are already enriched, I can
+# avoid unnecessary work and preserve the existing results.
+
 
 # --- Prompt Design ---
 # Q1
