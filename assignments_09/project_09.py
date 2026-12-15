@@ -1,4 +1,4 @@
-# Video link: pending
+# Video link: https://youtu.be/cBPg1XhStNs
 
 import requests
 from warmup_09 import get_client
