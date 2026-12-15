@@ -57,6 +57,11 @@ myself.
 I gain convenience and spend less time managing the setup.
 I give up some control, and moving to another platform may be harder.
 
+### Question 5
+
+The cloud may not be the best choice when the data is small enough to process on my own computer and does not require much computing power. For example, when testing a small Python project, running it locally may be faster and cheaper than using cloud services.
+
+
 ## Part 2: Cloud Landscape
 
 ### Question 1
