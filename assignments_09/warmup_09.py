@@ -4,6 +4,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 from supabase import create_client
 from datetime import date
+from calendar import monthrange
 
 
 #-----------------------
@@ -101,9 +102,16 @@ if __name__ == "__main__":
         # Already ran the test insert successfully.
     # insert_test_record(supabase)
 
-    records = get_records_by_date_range(
-        supabase, "2026-12-01", "2026-12-31"
+    today = date.today()
+    start = today.replace(day=1)
+    end = today.replace(
+        day=monthrange(today.year, today.month)[1]
     )
+
+    records = get_records_by_date_range(
+        supabase, start.isoformat(), end.isoformat()
+    )
+
     print("Records in date range:", records)
     safe_upsert(supabase, records)
 
